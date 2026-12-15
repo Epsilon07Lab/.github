@@ -40,7 +40,7 @@ Epsilon07Lab 是一个开放、小而专注的开发组织，探索 AI 协作在
 
 ## 参与贡献
 
-欢迎通过 Issue 提交问题、建议或玩法反馈；提交代码前请先阅读目标仓库的 `CONTRIBUTING.md` 与 `SECURITY.md`。
+欢迎通过 Issue 提交问题、建议或玩法反馈；提交代码前请先阅读目标仓库的 `SECURITY.md`。
 
 - 报告问题：[提交 Issue](https://github.com/Epsilon07Lab/black-iron-lord/issues)
 - 查看计划：[路线图](https://github.com/Epsilon07Lab/black-iron-lord/blob/main/docs/ROADMAP.md)
